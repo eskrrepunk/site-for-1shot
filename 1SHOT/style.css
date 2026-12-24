@@ -316,38 +316,41 @@ button {
 }
 
 .marquee {
+  display: flex;
+  overflow: hidden;
   padding-block: 16px;
   background: var(--bg-alt);
   border-block: 1px solid var(--line);
-  overflow: hidden;
+  user-select: none;
 }
-
-.marquee__track {
+.marquee__group {
   display: flex;
+  flex-shrink: 0;
+  align-items: center;
   gap: 32px;
-  width: max-content;
-  animation: marquee 30s linear infinite;
+  padding-right: 32px;
+  animation: marquee 35s linear infinite;
 }
 
-.marquee:hover .marquee__track {
-  animation-play-state: paused;
-}
 
-.marquee__track span {
+.marquee__group span {
   font-family: var(--mono);
-  font-size: 13px;
+  font-size: 18px;
   color: var(--text-faint);
   white-space: nowrap;
 }
 
-.marquee__track i {
+.marquee__group i {
   font-style: normal;
   color: var(--accent);
 }
 
 @keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
   to {
-    transform: translateX(-50%);
+    transform: translateX(-100%);
   }
 }
 
@@ -382,7 +385,6 @@ button {
   line-height: 1.7;
 }
 
-.zones,
 .price-grid,
 .bonus-grid,
 .contacts-grid {
@@ -390,6 +392,14 @@ button {
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
 }
+
+.zones {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: start;
+  gap: 24px;
+}
+
 
 .zone,
 .price-card,
@@ -423,6 +433,10 @@ button {
   height: 100%;
   object-fit: cover;
   transition: transform 0.5s ease;
+}
+
+.zone--vip .zone__media img {
+  object-position: 65% 50%;
 }
 
 .zone:hover .zone__media img {
@@ -469,11 +483,12 @@ button {
 }
 
 .zone__desc {
-  flex: 1;
+  min-height: 4.8em;
   margin-bottom: 20px;
   font-size: 14px;
   color: var(--text-dim);
 }
+
 
 .zone__toggle {
   display: inline-flex;
