@@ -1,372 +1,420 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>1SHOT — компьютерный клуб | СПб, Комендантский проспект</title>
-<meta name="description" content="40 ПК RTX 4060–4070, PS5 65&quot;, 24/7. Твоё место для игры. Ильюшина 5к1, м. Комендантский проспект.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1SHOT — компьютерный клуб | СПб, Комендантский проспект</title>
+  <meta name="description" content="40 ПК RTX 4060–4070, PS5 65&quot;, 24/7. Твоё место для игры. Ильюшина 5к1, м. Комендантский проспект.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="header" id="header">
-  <div class="container header__inner">
-    <a href="#top" class="brand">
-      <svg class="brand__mark" viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
-        <rect x="2" y="6" width="13" height="12" rx="2" stroke="currentColor" stroke-width="2"/>
-        <path d="M15 11l7-4v10l-7-4" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
-      </svg>
-      <span class="brand__name">1SHOT</span>
-      <span class="brand__tag">СПб Комендантский</span>
-    </a>
-    <nav class="nav" id="nav" aria-label="Навигация">
-      <a href="#zones">Зоны</a>
-      <a href="#prices">Тарифы</a>
-      <a href="#bonus">Бонусы</a>
-      <a href="#about">Клуб</a>
-      <a href="#contacts">Контакты</a>
-    </nav>
-    <div class="header__right">
-      <a href="tel:+79211112397" class="header__phone">+7 (921) 111-23-97</a>
-      <button class="btn btn--primary btn--sm" data-open-booking>Забронировать</button>
-      <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span></button>
-    </div>
-  </div>
-</header>
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="brand">
+        <svg class="brand__mark" viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
+          <rect x="2" y="6" width="13" height="12" rx="2" stroke="currentColor" stroke-width="2"/>
+          <path d="M15 11l7-4v10l-7-4" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand__name">1SHOT</span>
+        <span class="brand__tag">СПб Комендантский</span>
+      </a>
 
-<main id="top">
-
-<section class="hero">
-  <div class="hero__media">
-    <img src="assets/hero-hall.jpg" alt="Основной зал компьютерного клуба 1SHOT — ряды игровых ПК и кресел" fetchpriority="high">
-    <div class="hero__fade"></div>
-  </div>
-  <div class="container hero__inner">
-    <p class="hero__kicker">Компьютерный клуб · СПб · Комендантский проспект</p>
-    <h1 class="hero__title">Твоё место<br>для <em>игры</em></h1>
-    <p class="hero__sub">40 игровых ПК и PS5 на 65&quot;. RTX 4060–4070, 240–280 Гц мониторы, открыты 24/7 без перерывов.</p>
-    <div class="hero__actions">
-      <button class="btn btn--primary btn--lg" data-open-booking>Выбрать место</button>
-      <a href="#prices" class="btn btn--ghost btn--lg">Смотреть тарифы</a>
-    </div>
-    <ul class="hero__facts">
-      <li><strong>40</strong><span>ПК и консолей</span></li>
-      <li><strong>24/7</strong><span>без выходных</span></li>
-      <li><strong>RTX</strong><span>4060 / 4070</span></li>
-      <li><strong>PS5</strong><span>65&quot; 4K</span></li>
-    </ul>
-  </div>
-</section>
-
-<div class="marquee" aria-hidden="true">
-  <div class="marquee__track">
-    <span>GeForce RTX 4060 · 8GB</span><i>·</i><span>RTX 4070 · 12GB</span><i>·</i><span>240 Гц мониторы</span><i>·</i><span>PlayStation 5</span><i>·</i><span>HyperX Cloud II</span><i>·</i><span>24/7</span><i>·</i>
-    <span>GeForce RTX 4060 · 8GB</span><i>·</i><span>RTX 4070 · 12GB</span><i>·</i><span>240 Гц мониторы</span><i>·</i><span>PlayStation 5</span><i>·</i><span>HyperX Cloud II</span><i>·</i><span>24/7</span><i>·</i>
-  </div>
-</div>
-
-<section class="section" id="zones">
-  <div class="container">
-    <div class="section__head">
-      <p class="section__kicker">Игровые зоны</p>
-      <h2 class="section__title">Три зала —<br>три характера игры</h2>
-      <p class="section__lead">Собранное под киберспорт железо, фирменные коврики собственного производства и кресла, в которых можно сидеть всю ночь.</p>
-    </div>
-
-    <div class="zones">
-      <article class="zone zone--main">
-        <div class="zone__media">
-          <img src="assets/zone-pc.jpg" alt="Игрок за мощным ПК с RGB-периферией в основном зале" loading="lazy">
-          <div class="zone__scrim"></div>
-          <div class="zone__badge">30 ПК</div>
-        </div>
-        <div class="zone__body">
-          <h3 class="zone__name">Основной зал</h3>
-          <p class="zone__desc">Ряды одинаковых машин для ranked и каток. RTX 4060, 240 Гц, HyperX Cloud II.</p>
-          <button class="zone__toggle" aria-expanded="false" data-toggle>Характеристики
-            <svg viewBox="0 0 16 16" width="14" height="14" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-          <div class="zone__specs" hidden>
-            <dl class="specs">
-              <div><dt>Видеокарта</dt><dd>GeForce RTX 4060 8GB</dd></div>
-              <div><dt>Процессор</dt><dd>Intel Core i5-12400F · 2.5 GHz</dd></div>
-              <div><dt>Память</dt><dd>ADATA XPG GAMMIX D35 · 2×8GB DDR4 3200</dd></div>
-              <div><dt>Монитор</dt><dd>AOC 25G3ZM · 24.5" FHD · VA · 240Hz</dd></div>
-              <div><dt>Периферия</dt><dd>HyperX Pulsefire Core RGB · Dark Project KD87A / Alloy Origins · HyperX Cloud II</dd></div>
-              <div><dt>Кресло</dt><dd>Knight Outrider · коврик 900mm</dd></div>
-            </dl>
-            <p class="specs__note">Коврики — собственное производство клуба.</p>
-          </div>
-          <div class="zone__foot">
-            <span class="zone__price">от <strong>139 ₽</strong>/час</span>
-            <button class="btn btn--ghost btn--sm" data-open-booking data-zone="main">Забронировать</button>
-          </div>
-        </div>
-      </article>
-
-      <article class="zone zone--vip">
-        <div class="zone__media">
-          <img src="assets/zone-pc.jpg" alt="VIP-зал 1SHOT с RTX 4070 и мониторами 280 Гц" loading="lazy" style="object-position: 65% 50%">
-          <div class="zone__scrim"></div>
-          <div class="zone__badge">10 ПК · VIP</div>
-        </div>
-        <div class="zone__body">
-          <h3 class="zone__name">VIP зал</h3>
-          <p class="zone__desc">RTX 4070 12GB, IPS-мониторы 280 Гц и DXRACER OH/GB200 — для тех, кто играет на результат.</p>
-          <button class="zone__toggle" aria-expanded="false" data-toggle>Характеристики
-            <svg viewBox="0 0 16 16" width="14" height="14" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-          <div class="zone__specs" hidden>
-            <dl class="specs">
-              <div><dt>Видеокарта</dt><dd>GeForce RTX 4070 12GB</dd></div>
-              <div><dt>Процессор</dt><dd>Intel Core i5-12400F · 2.5 GHz</dd></div>
-              <div><dt>Память</dt><dd>ADATA XPG GAMMIX D35G · 16GB DDR4 3200</dd></div>
-              <div><dt>Монитор</dt><dd>ASUS TUF VG259QM · 24" FHD · IPS · 280Hz</dd></div>
-              <div><dt>Периферия</dt><dd>HyperX Pulsefire Surge RGB (беспроводная) · Dark Project KD87A · HyperX Cloud Alpha S</dd></div>
-              <div><dt>Кресло</dt><dd>DXRACER OH/GB200/N · коврик 900mm</dd></div>
-            </dl>
-            <p class="specs__note">Тихая зона, приоритетный вход для постоянных гостей.</p>
-          </div>
-          <div class="zone__foot">
-            <span class="zone__price">от <strong>229 ₽</strong>/час</span>
-            <button class="btn btn--ghost btn--sm" data-open-booking data-zone="vip">Забронировать</button>
-          </div>
-        </div>
-      </article>
-
-      <article class="zone zone--tv">
-        <div class="zone__media">
-          <img src="assets/zone-ps5.jpg" alt="TV-зона 1SHOT: PlayStation 5 и телевизор Samsung 65 дюймов 4K" loading="lazy">
-          <div class="zone__scrim"></div>
-          <div class="zone__badge">2 места · до 2 игроков</div>
-        </div>
-        <div class="zone__body">
-          <h3 class="zone__name">TV зона</h3>
-          <p class="zone__desc">PlayStation 5 на большом экране. Для компании — couch co-op на двоих.</p>
-          <button class="zone__toggle" aria-expanded="false" data-toggle>Характеристики
-            <svg viewBox="0 0 16 16" width="14" height="14" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-          <div class="zone__specs" hidden>
-            <dl class="specs">
-              <div><dt>Консоль</dt><dd>PlayStation 5 · 825 GB + внешний диск 1 TB</dd></div>
-              <div><dt>Экран</dt><dd>Samsung 65" · 4K · 60Hz</dd></div>
-              <div><dt>Места</dt><dd>2 кресла / диван · до 2 игроков</dd></div>
-            </dl>
-            <p class="specs__note">Геймпады и игры — уточняй у администратора на месте.</p>
-          </div>
-          <div class="zone__foot">
-            <span class="zone__price">от <strong>279 ₽</strong>/час</span>
-            <button class="btn btn--ghost btn--sm" data-open-booking data-zone="tv">Забронировать</button>
-          </div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-
-
-<section class="section section--alt" id="prices">
-  <div class="container">
-    <div class="section__head">
-      <p class="section__kicker">Тарифы</p>
-      <h2 class="section__title">Честный прайс.<br>Без скрытых платежей</h2>
-      <p class="section__lead">Оплата по факту, пакеты «3 и 5 часов» и «Вся ночь» дешевле почасовой оплаты.</p>
-    </div>
-
-    <div class="period-switch" role="tablist" aria-label="Дни тарифа">
-      <button class="period-switch__btn is-active" role="tab" aria-selected="true" data-period="weekday">Будни <span>ВС 16:00 — ПТ 16:00</span></button>
-      <button class="period-switch__btn" role="tab" aria-selected="false" data-period="weekend">Выходные <span>ПТ 16:00 — ВС 16:00</span></button>
-    </div>
-
-    <div class="price-grid" id="priceGrid"></div>
-
-    <p class="prices__note">Указаны актуальные цены в рублях. Пакет «Вся ночь» — с 22:00 до 08:00. Точную стоимость уточняй у администратора.</p>
-  </div>
-</section>
-
-
-<section class="section" id="bonus">
-  <div class="container">
-    <div class="section__head">
-      <p class="section__kicker">Бонусы и акции</p>
-      <h2 class="section__title">Играй чаще —<br>плати меньше</h2>
-    </div>
-    <div class="bonus-grid">
-      <article class="bonus-card">
-        <div class="bonus-card__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="26" height="26" fill="none"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-        </div>
-        <h3>Telegram +1 час</h3>
-        <p>Подпишись на наш канал, покажи подписку администратору — и получи час в основной зал бесплатно.</p>
-        <a class="bonus-card__link" href="https://t.me/1shotspb_komendantsky" target="_blank" rel="noopener">Открыть канал →</a>
-      </article>
-      <article class="bonus-card">
-        <div class="bonus-card__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="26" height="26" fill="none"><path d="M12 20s-7-4.6-9.3-9A5.4 5.4 0 0112 6.6 5.4 5.4 0 0121.3 11C19 15.4 12 20 12 20z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-        </div>
-        <h3>Отзыв +1 час</h3>
-        <p>Оставь отзыв о клубе, дождись модерации и покажи его админу — начислим час в основной зал.</p>
-      </article>
-      <article class="bonus-card">
-        <div class="bonus-card__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="26" height="26" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v10M9.5 9.5h3.8a2 2 0 010 4H10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-        </div>
-        <h3>Кэшбэк 10%</h3>
-        <p>С каждой покупки начисляем бонусы. Копи и оплачивай ими игровое время — чем чаще играешь, тем дешевле час.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="section section--alt" id="about">
-  <div class="container">
-    <div class="about-grid">
-      <div class="about__text">
-        <p class="section__kicker">Клуб</p>
-        <h2 class="section__title">Не просто клуб.<br>Точка притяжения геймеров района</h2>
-        <p class="section__lead">1SHOT открылся на Комендантском проспекте и с первого дня работает 24/7. Рядом с м. Комендантский проспект — дойти пешком 7 минут от метро.</p>
-        <ul class="about__facts">
-          <li><strong>40</strong><span>ПК и консолей</span></li>
-          <li><strong>24/7</strong><span>режим работы</span></li>
-          <li><strong>2</strong><span>этажа зала</span></li>
-          <li><strong>10%</strong><span>кэшбэк бонусами</span></li>
-        </ul>
-        <a class="btn btn--primary" href="#contacts">Как нас найти</a>
-      </div>
-      <div class="about__media">
-        <figure class="about__img about__img--main">
-          <img src="assets/reception.jpg" alt="Стойка ресепшена 1SHOT с логотипом на стене" loading="lazy">
-        </figure>
-        <figure class="about__img about__img--side">
-          <img src="assets/bar-lounge.jpg" alt="Бар-зона 1SHOT с холодильниками напитков и неоновым коридором" loading="lazy">
-          <figcaption>Бар и лаунж — отдохни между катками</figcaption>
-        </figure>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="contacts">
-  <div class="container">
-    <div class="section__head">
-      <p class="section__kicker">Контакты</p>
-      <h2 class="section__title">Ждём тебя<br>в Комендантском</h2>
-    </div>
-    <div class="contacts-grid">
-      <div class="contact-card">
-        <h3>Адрес</h3>
-        <p class="contact-card__big">ул. Ильюшина, 5, корп. 1</p>
-        <p>2-й этаж · 7 мин от м. Комендантский проспект</p>
-        <a class="btn btn--ghost btn--sm" href="https://yandex.ru/maps/?text=Санкт-Петербург, ул. Ильюшина, 5к1" target="_blank" rel="noopener">Открыть карту →</a>
-      </div>
-      <div class="contact-card">
-        <h3>Режим работы</h3>
-        <p class="contact-card__big">24 / 7 / 365</p>
-        <p>Без выходных и перерывов. Ночная смена — обычное дело.</p>
-      </div>
-      <div class="contact-card">
-        <h3>Телефон</h3>
-        <p class="contact-card__big"><a href="tel:+79211112397">+7 (921) 111-23-97</a></p>
-        <p>Звони — подберём место под твою катку.</p>
-        <a class="btn btn--ghost btn--sm" href="https://vk.com/1shotspb_komendantsky" target="_blank" rel="noopener">ВКонтакте →</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-</main>
-
-
-
-<footer class="footer">
-  <div class="container footer__inner">
-    <div class="footer__brand">
-      <span class="brand__name">1SHOT</span>
-      <p>Твоё место для игры.<br>СПб, Комендантский проспект.</p>
-    </div>
-    <div class="footer__cols">
-      <div>
-        <h4>Навигация</h4>
+      <nav class="nav" id="nav" aria-label="Навигация">
         <a href="#zones">Зоны</a>
         <a href="#prices">Тарифы</a>
         <a href="#bonus">Бонусы</a>
+        <a href="#about">Клуб</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header__right">
+        <a href="tel:+79211112397" class="header__phone">+7 (921) 111-23-97</a>
+        <button type="button" class="btn btn--primary btn--sm" data-open-booking>Забронировать</button>
+        <button type="button" class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
       </div>
-      <div>
-        <h4>Контакты</h4>
-        <a href="tel:+79211112397">+7 (921) 111-23-97</a>
-        <a href="https://vk.com/1shotspb_komendantsky" target="_blank" rel="noopener">VK: @1shotspb_komendantsky</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero__media">
+        <img src="assets/hero-hall.jpg" alt="Основной зал компьютерного клуба 1SHOT — ряды игровых ПК и кресел" fetchpriority="high">
+        <div class="hero__fade"></div>
       </div>
-      <div>
-        <h4>Адрес</h4>
-        <p>ул. Ильюшина, 5, корп. 1<br>2-й этаж · СПб</p>
+
+      <div class="container hero__inner">
+        <p class="hero__kicker">Компьютерный клуб · СПб · Комендантский проспект</p>
+        <h1 class="hero__title">Твоё место<br>для <em>игры</em></h1>
+        <p class="hero__sub">40 игровых ПК и PS5 на 65&quot;. RTX 4060–4070, 240–280 Гц мониторы, открыты 24/7 без перерывов.</p>
+
+        <div class="hero__actions">
+          <button type="button" class="btn btn--primary btn--lg" data-open-booking>Выбрать место</button>
+          <a href="#prices" class="btn btn--ghost btn--lg">Смотреть тарифы</a>
+        </div>
+
+        <ul class="hero__facts">
+          <li><strong>40</strong><span>ПК и консолей</span></li>
+          <li><strong>24/7</strong><span>без выходных</span></li>
+          <li><strong>RTX</strong><span>4060 / 4070</span></li>
+          <li><strong>PS5</strong><span>65&quot; 4K</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>GeForce RTX 4060 · 8GB</span><i>·</i>
+        <span>RTX 4070 · 12GB</span><i>·</i>
+        <span>240 Гц мониторы</span><i>·</i>
+        <span>PlayStation 5</span><i>·</i>
+        <span>HyperX Cloud II</span><i>·</i>
+        <span>24/7</span><i>·</i>
+        <span>GeForce RTX 4060 · 8GB</span><i>·</i>
+        <span>RTX 4070 · 12GB</span><i>·</i>
+        <span>240 Гц мониторы</span><i>·</i>
+        <span>PlayStation 5</span><i>·</i>
+        <span>HyperX Cloud II</span><i>·</i>
+        <span>24/7</span><i>·</i>
+      </div>
+    </div>
+
+    <section class="section" id="zones">
+      <div class="container">
+        <div class="section__head">
+          <p class="section__kicker">Игровые зоны</p>
+          <h2 class="section__title">Три зала —<br>три характера игры</h2>
+          <p class="section__lead">Собранное под киберспорт железо, фирменные коврики собственного производства и кресла, в которых можно сидеть всю ночь.</p>
+        </div>
+
+        <div class="zones">
+          <article class="zone zone--main">
+            <div class="zone__media">
+              <img src="assets/zone-pc.jpg" alt="Игрок за мощным ПК с RGB-периферией в основном зале" loading="lazy">
+              <div class="zone__scrim"></div>
+              <div class="zone__badge">30 ПК</div>
+            </div>
+            <div class="zone__body">
+              <h3 class="zone__name">Основной зал</h3>
+              <p class="zone__desc">Ряды одинаковых машин для ranked и каток. RTX 4060, 240 Гц, HyperX Cloud II.</p>
+              <button type="button" class="zone__toggle" aria-expanded="false" data-toggle>
+                Характеристики
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true">
+                  <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <div class="zone__specs" hidden>
+                <dl class="specs">
+                  <div><dt>Видеокарта</dt><dd>GeForce RTX 4060 8GB</dd></div>
+                  <div><dt>Процессор</dt><dd>Intel Core i5-12400F · 2.5 GHz</dd></div>
+                  <div><dt>Память</dt><dd>ADATA XPG GAMMIX D35 · 2×8GB DDR4 3200</dd></div>
+                  <div><dt>Монитор</dt><dd>AOC 25G3ZM · 24.5" FHD · VA · 240Hz</dd></div>
+                  <div><dt>Периферия</dt><dd>HyperX Pulsefire Core RGB · Dark Project KD87A / Alloy Origins · HyperX Cloud II</dd></div>
+                  <div><dt>Кресло</dt><dd>Knight Outrider · коврик 900mm</dd></div>
+                </dl>
+                <p class="specs__note">Коврики — собственное производство клуба.</p>
+              </div>
+              <div class="zone__foot">
+                <span class="zone__price">от <strong>139 ₽</strong>/час</span>
+                <button type="button" class="btn btn--ghost btn--sm" data-open-booking data-zone="main">Забронировать</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="zone zone--vip">
+            <div class="zone__media">
+              <img src="assets/zone-pc.jpg" alt="VIP-зал 1SHOT с RTX 4070 и мониторами 280 Гц" loading="lazy">
+              <div class="zone__scrim"></div>
+              <div class="zone__badge">10 ПК · VIP</div>
+            </div>
+            <div class="zone__body">
+              <h3 class="zone__name">VIP зал</h3>
+              <p class="zone__desc">RTX 4070 12GB, IPS-мониторы 280 Гц и DXRACER OH/GB200 — для тех, кто играет на результат.</p>
+              <button type="button" class="zone__toggle" aria-expanded="false" data-toggle>
+                Характеристики
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true">
+                  <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <div class="zone__specs" hidden>
+                <dl class="specs">
+                  <div><dt>Видеокарта</dt><dd>GeForce RTX 4070 12GB</dd></div>
+                  <div><dt>Процессор</dt><dd>Intel Core i5-12400F · 2.5 GHz</dd></div>
+                  <div><dt>Память</dt><dd>ADATA XPG GAMMIX D35G · 16GB DDR4 3200</dd></div>
+                  <div><dt>Монитор</dt><dd>ASUS TUF VG259QM · 24" FHD · IPS · 280Hz</dd></div>
+                  <div><dt>Периферия</dt><dd>HyperX Pulsefire Surge RGB (беспроводная) · Dark Project KD87A · HyperX Cloud Alpha S</dd></div>
+                  <div><dt>Кресло</dt><dd>DXRACER OH/GB200/N · коврик 900mm</dd></div>
+                </dl>
+                <p class="specs__note">Тихая зона, приоритетный вход для постоянных гостей.</p>
+              </div>
+              <div class="zone__foot">
+                <span class="zone__price">от <strong>229 ₽</strong>/час</span>
+                <button type="button" class="btn btn--ghost btn--sm" data-open-booking data-zone="vip">Забронировать</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="zone zone--tv">
+            <div class="zone__media">
+              <img src="assets/zone-ps5.jpg" alt="TV-зона 1SHOT: PlayStation 5 и телевизор Samsung 65 дюймов 4K" loading="lazy">
+              <div class="zone__scrim"></div>
+              <div class="zone__badge">2 места · до 2 игроков</div>
+            </div>
+            <div class="zone__body">
+              <h3 class="zone__name">TV зона</h3>
+              <p class="zone__desc">PlayStation 5 на большом экране. Для компании — couch co-op на двоих.</p>
+              <button type="button" class="zone__toggle" aria-expanded="false" data-toggle>
+                Характеристики
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true">
+                  <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <div class="zone__specs" hidden>
+                <dl class="specs">
+                  <div><dt>Консоль</dt><dd>PlayStation 5 · 825 GB + внешний диск 1 TB</dd></div>
+                  <div><dt>Экран</dt><dd>Samsung 65" · 4K · 60Hz</dd></div>
+                  <div><dt>Места</dt><dd>2 кресла / диван · до 2 игроков</dd></div>
+                </dl>
+                <p class="specs__note">Геймпады и игры — уточняй у администратора на месте.</p>
+              </div>
+              <div class="zone__foot">
+                <span class="zone__price">от <strong>279 ₽</strong>/час</span>
+                <button type="button" class="btn btn--ghost btn--sm" data-open-booking data-zone="tv">Забронировать</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="prices">
+      <div class="container">
+        <div class="section__head">
+          <p class="section__kicker">Тарифы</p>
+          <h2 class="section__title">Честный прайс.<br>Без скрытых платежей</h2>
+          <p class="section__lead">Оплата по факту, пакеты «3 и 5 часов» и «Вся ночь» дешевле почасовой оплаты.</p>
+        </div>
+
+        <div class="period-switch" role="tablist" aria-label="Дни тарифа">
+          <button type="button" class="period-switch__btn is-active" role="tab" aria-selected="true" data-period="weekday">
+            Будни <span>ВС 16:00 — ПТ 16:00</span>
+          </button>
+          <button type="button" class="period-switch__btn" role="tab" aria-selected="false" data-period="weekend">
+            Выходные <span>ПТ 16:00 — ВС 16:00</span>
+          </button>
+        </div>
+
+        <div class="price-grid" id="priceGrid"></div>
+
+        <p class="prices__note">Указаны актуальные цены в рублях. Пакет «Вся ночь» — с 22:00 до 08:00. Точную стоимость уточняй у администратора.</p>
+      </div>
+    </section>
+
+    <section class="section" id="bonus">
+      <div class="container">
+        <div class="section__head">
+          <p class="section__kicker">Бонусы и акции</p>
+          <h2 class="section__title">Играй чаще —<br>плати меньше</h2>
+        </div>
+
+        <div class="bonus-grid">
+          <article class="bonus-card">
+            <div class="bonus-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none">
+                <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Telegram +1 час</h3>
+            <p>Подпишись на наш канал, покажи подписку администратору — и получи час в основной зал бесплатно.</p>
+            <a class="bonus-card__link" href="https://t.me/1shotspb_komendantsky" target="_blank" rel="noopener">Открыть канал →</a>
+          </article>
+
+          <article class="bonus-card">
+            <div class="bonus-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none">
+                <path d="M12 20s-7-4.6-9.3-9A5.4 5.4 0 0112 6.6 5.4 5.4 0 0121.3 11C19 15.4 12 20 12 20z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Отзыв +1 час</h3>
+            <p>Оставь отзыв о клубе, дождись модерации и покажи его админу — начислим час в основной зал.</p>
+          </article>
+
+          <article class="bonus-card">
+            <div class="bonus-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M12 7v10M9.5 9.5h3.8a2 2 0 010 4H10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Кэшбэк 10%</h3>
+            <p>С каждой покупки начисляем бонусы. Копи и оплачивай ими игровое время — чем чаще играешь, тем дешевле час.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about__text">
+            <p class="section__kicker">Клуб</p>
+            <h2 class="section__title">Не просто клуб.<br>Точка притяжения геймеров района</h2>
+            <p class="section__lead">1SHOT открылся на Комендантском проспекте и с первого дня работает 24/7. Рядом с м. Комендантский проспект — дойти пешком 7 минут от метро.</p>
+            <ul class="about__facts">
+              <li><strong>40</strong><span>ПК и консолей</span></li>
+              <li><strong>24/7</strong><span>режим работы</span></li>
+              <li><strong>2</strong><span>этажа зала</span></li>
+              <li><strong>10%</strong><span>кэшбэк бонусами</span></li>
+            </ul>
+            <a class="btn btn--primary" href="#contacts">Как нас найти</a>
+          </div>
+
+          <div class="about__media">
+            <figure class="about__img about__img--main">
+              <img src="assets/reception.jpg" alt="Стойка ресепшена 1SHOT с логотипом на стене" loading="lazy">
+            </figure>
+            <figure class="about__img about__img--side">
+              <img src="assets/bar-lounge.jpg" alt="Бар-зона 1SHOT с холодильниками напитков и неоновым коридором" loading="lazy">
+              <figcaption>Бар и лаунж — отдохни между катками</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="section__head">
+          <p class="section__kicker">Контакты</p>
+          <h2 class="section__title">Ждём тебя<br>в Комендантском</h2>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="contact-card">
+            <h3>Адрес</h3>
+            <p class="contact-card__big">ул. Ильюшина, 5, корп. 1</p>
+            <p>2-й этаж · 7 мин от м. Комендантский проспект</p>
+            <a class="btn btn--ghost btn--sm" href="https://yandex.ru/maps/?text=Санкт-Петербург, ул. Ильюшина, 5к1" target="_blank" rel="noopener">Открыть карту →</a>
+          </div>
+
+          <div class="contact-card">
+            <h3>Режим работы</h3>
+            <p class="contact-card__big">24 / 7 / 365</p>
+            <p>Без выходных и перерывов. Ночная смена — обычное дело.</p>
+          </div>
+
+          <div class="contact-card">
+            <h3>Телефон</h3>
+            <p class="contact-card__big"><a href="tel:+79211112397">+7 (921) 111-23-97</a></p>
+            <p>Звони — подберём место под твою катку.</p>
+            <a class="btn btn--ghost btn--sm" href="https://vk.com/1shotspb_komendantsky" target="_blank" rel="noopener">ВКонтакте →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__name">1SHOT</span>
+        <p>Твоё место для игры.<br>СПб, Комендантский проспект.</p>
+      </div>
+
+      <div class="footer__cols">
+        <div>
+          <h4>Навигация</h4>
+          <a href="#zones">Зоны</a>
+          <a href="#prices">Тарифы</a>
+          <a href="#bonus">Бонусы</a>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <a href="tel:+79211112397">+7 (921) 111-23-97</a>
+          <a href="https://vk.com/1shotspb_komendantsky" target="_blank" rel="noopener">VK: @1shotspb_komendantsky</a>
+        </div>
+        <div>
+          <h4>Адрес</h4>
+          <p>ул. Ильюшина, 5, корп. 1<br>2-й этаж · СПб</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© 2026 1SHOT. Компьютерный клуб, Санкт-Петербург.</p>
+      <p>Играйте ответственно. 18+</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingTitle" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__panel">
+      <button type="button" class="modal__close" data-close-modal aria-label="Закрыть">×</button>
+      <h3 id="bookingTitle">Быстрое бронирование</h3>
+      <p class="modal__sub">Выбери зону и время — администратор подтвердит место.</p>
+
+      <form id="bookingForm" novalidate>
+        <div class="field">
+          <label for="zone">Зона</label>
+          <select id="zone" name="zone">
+            <option value="main">Основной зал · от 139 ₽/час</option>
+            <option value="vip">VIP зал · от 229 ₽/час</option>
+            <option value="tv">TV зона · от 279 ₽/час</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="tariff">Тариф</label>
+          <select id="tariff" name="tariff">
+            <option value="hour">1 час</option>
+            <option value="three">3 часа</option>
+            <option value="five">5 часов</option>
+            <option value="night">Вся ночь (22:00–08:00)</option>
+          </select>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="date">Дата</label>
+            <input type="date" id="date" name="date" required>
+          </div>
+          <div class="field">
+            <label for="time">Время</label>
+            <input type="time" id="time" name="time" value="20:00" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="name">Имя</label>
+          <input type="text" id="name" name="name" placeholder="Как к тебе обращаться" autocomplete="name" required>
+        </div>
+
+        <div class="field">
+          <label for="phone">Телефон</label>
+          <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" required>
+        </div>
+
+        <p class="modal__error" id="bookingError" hidden>Заполни имя и телефон, чтобы мы могли подтвердить бронь.</p>
+
+        <button type="submit" class="btn btn--primary btn--lg btn--block">Отправить заявку</button>
+        <p class="modal__note">Или позвони сам: <a href="tel:+79211112397">+7 (921) 111-23-97</a></p>
+      </form>
+
+      <div class="modal__success" id="bookingSuccess" hidden>
+        <div class="modal__success-icon" aria-hidden="true">✓</div>
+        <h3>Заявка отправлена</h3>
+        <p>Администратор свяжется с тобой в ближайшее время для подтверждения. Можешь также позвонить: <a href="tel:+79211112397">+7 (921) 111-23-97</a></p>
+        <button type="button" class="btn btn--primary btn--lg btn--block" data-close-modal>Отлично</button>
       </div>
     </div>
   </div>
-  <div class="container footer__bottom">
-    <p>© 2026 1SHOT. Компьютерный клуб, Санкт-Петербург.</p>
-    <p>Играйте ответственно. 18+</p>
-  </div>
-</footer>
 
-<div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingTitle" hidden>
-  <div class="modal__backdrop" data-close-modal></div>
-  <div class="modal__panel">
-    <button class="modal__close" data-close-modal aria-label="Закрыть">×</button>
-    <h3 id="bookingTitle">Быстрое бронирование</h3>
-    <p class="modal__sub">Выбери зону и время — администратор подтвердит место.</p>
-    <form id="bookingForm" novalidate>
-      <div class="field">
-        <label for="zone">Зона</label>
-        <select id="zone" name="zone">
-          <option value="main">Основной зал · от 139 ₽/час</option>
-          <option value="vip">VIP зал · от 229 ₽/час</option>
-          <option value="tv">TV зона · от 279 ₽/час</option>
-        </select>
-      </div>
-      <div class="field">
-        <label for="tariff">Тариф</label>
-        <select id="tariff" name="tariff">
-          <option value="hour">1 час</option>
-          <option value="three">3 часа</option>
-          <option value="five">5 часов</option>
-          <option value="night">Вся ночь (22:00–08:00)</option>
-        </select>
-      </div>
-      <div class="field-row">
-        <div class="field">
-          <label for="date">Дата</label>
-          <input type="date" id="date" name="date" required>
-        </div>
-        <div class="field">
-          <label for="time">Время</label>
-          <input type="time" id="time" name="time" value="20:00" required>
-        </div>
-      </div>
-      <div class="field">
-        <label for="name">Имя</label>
-        <input type="text" id="name" name="name" placeholder="Как к тебе обращаться" required>
-      </div>
-      <div class="field">
-        <label for="phone">Телефон</label>
-        <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
-      </div>
-      <p class="modal__error" id="bookingError" hidden>Заполни имя и телефон, чтобы мы могли подтвердить бронь.</p>
-      <button type="submit" class="btn btn--primary btn--lg btn--block">Отправить заявку</button>
-      <p class="modal__note">Или позвони сам: <a href="tel:+79211112397">+7 (921) 111-23-97</a></p>
-    </form>
-    <div class="modal__success" id="bookingSuccess" hidden>
-      <div class="modal__success-icon" aria-hidden="true">✓</div>
-      <h3>Заявка отправлена</h3>
-      <p>Администратор свяжется с тобой в ближайшее время для подтверждения. Можешь также позвонить: <a href="tel:+79211112397">+7 (921) 111-23-97</a></p>
-      <button class="btn btn--ghost" data-close-modal>Закрыть</button>
-    </div>
-  </div>
-</div>
-
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
