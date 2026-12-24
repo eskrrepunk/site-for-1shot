@@ -1,6 +1,3 @@
-// ============ 1SHOT — Лендинг ============
-
-// --- Header scroll effect ---
 const header = document.getElementById('header');
 window.addEventListener('scroll', () => {
   header.style.background = window.scrollY > 50
@@ -8,7 +5,6 @@ window.addEventListener('scroll', () => {
     : 'rgba(9,9,11,0.85)';
 }, { passive: true });
 
-// --- Mobile nav ---
 const burger = document.getElementById('burger');
 const nav = document.getElementById('nav');
 burger.addEventListener('click', () => {
@@ -24,7 +20,6 @@ nav.addEventListener('click', (e) => {
   }
 });
 
-// --- Zone specs toggle ---
 document.querySelectorAll('[data-toggle]').forEach(btn => {
   btn.addEventListener('click', () => {
     const specs = btn.nextElementSibling;
@@ -34,7 +29,6 @@ document.querySelectorAll('[data-toggle]').forEach(btn => {
   });
 });
 
-// ============ PRICES ============
 const PRICES = {
   weekday: {
     zones: [
@@ -147,10 +141,8 @@ document.querySelectorAll('[data-period]').forEach(btn => {
   });
 });
 
-// Initial render
 renderPrices('weekday');
 
-// ============ BOOKING MODAL ============
 const modal = document.getElementById('bookingModal');
 const bookingForm = document.getElementById('bookingForm');
 const bookingSuccess = document.getElementById('bookingSuccess');
@@ -181,11 +173,9 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && !modal.hidden) closeModal();
 });
 
-// Set min date to today
 const dateInput = document.getElementById('date');
 dateInput.min = new Date().toISOString().split('T')[0];
 
-// Form submit
 bookingForm.addEventListener('submit', (e) => {
   e.preventDefault();
   const name = document.getElementById('name').value.trim();
